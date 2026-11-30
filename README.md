@@ -1,4 +1,4 @@
-# Gemeenteiconen.nl Redesign
+# Gemeenteniconen.nl Redesign
 
 ## Inhoudsopgave Readme
 
@@ -15,7 +15,7 @@
 <img width="1706" height="1310" alt="image" src="https://github.com/user-attachments/assets/d131a782-4db1-4ec7-ab42-af2638a84db9" />
 https://rowynn-eu.github.io/fdnd-client-website/
 
-Ik heb voor OpenGemeente een redesign gemaakt voor hun website, gemeenteiconen.nl, dat de gebruikerservaring van de huidige website hoort te verbeteren. 
+Ik heb voor OpenGemeenten een redesign gemaakt voor hun website, gemeenteniconen.nl, dat de gebruikerservaring van de huidige website hoort te verbeteren. 
 
 Op de pagina vind je een overzicht waar het product over gaat, hoe je iconen kunt gebruiken, en welke recent zijn toegevoegd. Verder is de inhoud van de huidige website gelijk aan de inhoud die nu live staat, met alleen een andere opbouw van HTML, CSS en JS.
 
@@ -36,10 +36,10 @@ Hier hebben is de basis structuur van het HTML bestand waar stap voor stap wordt
 
 ### Head
 
-In de <head> worden er drie bestanden geladen. De stylesheet, dat alles bevat in `gemeenteiconen.css`, de favicon, dat een blauwe versie is van de [OpenGemeente](https://www.opengemeenten.nl/) logo, en `script.js` wordt geladen, dat zorgt voor de Mobile Menu en Dark Mode toggle functies zorgen.
+In de <head> worden er drie bestanden geladen. De stylesheet, dat alles bevat in `gemeenteniconen.css`, de favicon, dat een blauwe versie is van de [OpenGemeente](https://www.opengemeenten.nl/) logo, en `script.js` wordt geladen, dat zorgt voor de Mobile Menu en Dark Mode toggle functies zorgen.
 
 ```HTML
-        <link rel="stylesheet" href="./styles/gemeenteiconen.css">
+        <link rel="stylesheet" href="./styles/gemeenteniconen.css">
         <link rel="shortcut icon" href="./assets/favicon.png" type="image/x-icon">
         <script defer src="./scripts/script.js"></script>
 ```
@@ -84,7 +84,7 @@ Verder, vanuit de `<header>` en `<footer>` kan je de andere pagina's bekijken.
 <section>
     <h2>Waarom?</h2>
     <p>
-        Gemeenteiconen is een initiatief van OpenGemeenten en wordt doorlopend aangevuld door gemeenten en
+        Gemeenteniconen is een initiatief van OpenGemeenten en wordt doorlopend aangevuld door gemeenten en
         overheidsinstanties.
     </p>
     <p>
